@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soumyadeep Jana | DevOps & Cloud Engineer</title>
+  <meta name="description" content="Portfolio of Soumyadeep Jana - DevOps & Cloud Engineer specializing in CI/CD, Cloud Infrastructure, and Big Data" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <div class="loader-text" data-text="Loading...">Loading...</div>
+    </div>
+  </div>
+
+  <!-- ========== CUSTOM CURSOR ========== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ========== SCROLL PROGRESS ========== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="header" id="header">
+    <nav class="navbar container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">&lt;/&gt;</span>
+        <span class="logo-text">Soumyadeep<span class="accent">Jana</span></span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+        <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+        <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+          <i class="fas fa-sun"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+    <div class="hero-content container">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Open to DevOps / Cloud roles
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Soumyadeep Jana</span>
+      </h1>
+      <div class="hero-typewriter">
+        <span class="typewriter-prefix">I </span>
+        <span class="typewriter-text" id="typewriterText"></span>
+        <span class="typewriter-cursor">|</span>
+      </div>
+      <p class="hero-description">
+        Passionate about building robust CI/CD pipelines, managing cloud infrastructure, 
+        and leveraging Big Data technologies. Specializing in DevOps &amp; Cloud Engineering 
+        to deliver scalable, reliable solutions.
+      </p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary">
+          View My Work <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          Get In Touch <i class="fas fa-paper-plane"></i>
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/soumyadeep-jana-368" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:soumyadeepjana368@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-user"></i></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <div class="image-wrapper">
+            <div class="image-placeholder">
+              <i class="fas fa-user-astronaut"></i>
+            </div>
+            <div class="image-decoration">
+              <span class="deco-shape deco-1"></span>
+              <span class="deco-shape deco-2"></span>
+              <span class="deco-shape deco-3"></span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <h3>An Aspiring <span class="accent">DevOps &amp; Cloud Engineer</span> Based in Punjab, India</h3>
+          <p>
+            To secure a challenging DevOps / Cloud Engineering position where I can effectively 
+            contribute my skills in Linux, CI/CD automation, Big Data, and Cloud infrastructure 
+            management, while growing in a dynamic and technology-driven environment.
+          </p>
+          <p>
+            Currently pursuing my MCA in Cloud Computing &amp; DevOps at Chandigarh University, 
+            I'm deeply passionate about automating infrastructure, building efficient CI/CD 
+            pipelines, and leveraging cloud platforms to solve real-world problems.
+          </p>
+          <p>
+            I hold a <strong>Cloud Computing</strong> certification from <strong>Coursera</strong>, covering 
+            cloud architecture, deployment models, and core cloud services — complementing my hands-on 
+            experience with AWS, Docker, and Jenkins.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="2">0</span>
+              <span class="stat-plus">+</span>
+              <span class="stat-label">Years Learning</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="10">0</span>
+              <span class="stat-plus">+</span>
+              <span class="stat-label">Projects Done</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="5">0</span>
+              <span class="stat-plus">+</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="92">0</span>
+              <span class="stat-plus">%</span>
+              <span class="stat-label">12th Score</span>
+            </div>
+          </div>
+          <div class="about-cta">
+            <a href="#" class="btn btn-primary">
+              Download Resume <i class="fas fa-download"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">What I Know</span>
+        <h2 class="section-title">My Skills</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-code"></i></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      <div class="skills-tabs reveal">
+        <button class="skill-tab active" data-tab="cloud-devops">Cloud &amp; DevOps</button>
+        <button class="skill-tab" data-tab="programming">Programming</button>
+        <button class="skill-tab" data-tab="tools">Big Data &amp; Tools</button>
+      </div>
+      <div class="skills-content">
+        <div class="skills-grid active" id="cloud-devops">
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fab fa-aws"></i></div>
+            <div class="skill-info">
+              <h4>AWS (EC2, S3, IAM, VPC)</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="82"></div>
+              </div>
+              <span class="skill-percent">82%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fab fa-linux"></i></div>
+            <div class="skill-info">
+              <h4>Linux (Ubuntu)</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="85"></div>
+              </div>
+              <span class="skill-percent">85%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fab fa-docker"></i></div>
+            <div class="skill-info">
+              <h4>Docker</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="78"></div>
+              </div>
+              <span class="skill-percent">78%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fas fa-cogs"></i></div>
+            <div class="skill-info">
+              <h4>Jenkins CI/CD</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="80"></div>
+              </div>
+              <span class="skill-percent">80%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+            <div class="skill-info">
+              <h4>Cloud Computing</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="75"></div>
+              </div>
+              <span class="skill-percent">75%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fas fa-terminal"></i></div>
+            <div class="skill-info">
+              <h4>Bash / Shell Scripting</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="80"></div>
+              </div>
+              <span class="skill-percent">80%</span>
+            </div>
+          </div>
+        </div>
+        <div class="skills-grid" id="programming">
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fab fa-python"></i></div>
+            <div class="skill-info">
+              <h4>Python</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="78"></div>
+              </div>
+              <span class="skill-percent">78%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+            <div class="skill-info">
+              <h4>Git &amp; GitHub</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="88"></div>
+              </div>
+              <span class="skill-percent">88%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fas fa-code"></i></div>
+            <div class="skill-info">
+              <h4>Data Structures &amp; Algorithms</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="70"></div>
+              </div>
+              <span class="skill-percent">70%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fas fa-robot"></i></div>
+            <div class="skill-info">
+              <h4>Machine Learning Basics</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="65"></div>
+              </div>
+              <span class="skill-percent">65%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fab fa-html5"></i></div>
+            <div class="skill-info">
+              <h4>HTML / CSS Basics</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="72"></div>
+              </div>
+              <span class="skill-percent">72%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fas fa-database"></i></div>
+            <div class="skill-info">
+              <h4>SQL Basics</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="68"></div>
+              </div>
+              <span class="skill-percent">68%</span>
+            </div>
+          </div>
+        </div>
+        <div class="skills-grid" id="tools">
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fas fa-server"></i></div>
+            <div class="skill-info">
+              <h4>Hadoop (HDFS, MapReduce, YARN)</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="75"></div>
+              </div>
+              <span class="skill-percent">75%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+            <div class="skill-info">
+              <h4>Version Control (Git/GitHub)</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="88"></div>
+              </div>
+              <span class="skill-percent">88%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fab fa-jira"></i></div>
+            <div class="skill-info">
+              <h4>JIRA</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="72"></div>
+              </div>
+              <span class="skill-percent">72%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fas fa-terminal"></i></div>
+            <div class="skill-info">
+              <h4>Linux Administration</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="82"></div>
+              </div>
+              <span class="skill-percent">82%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fas fa-cogs"></i></div>
+            <div class="skill-info">
+              <h4>Software Testing</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="70"></div>
+              </div>
+              <span class="skill-percent">70%</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+            <div class="skill-info">
+              <h4>CI/CD Pipelines (Jenkins)</h4>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="80"></div>
+              </div>
+              <span class="skill-percent">80%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">What I Offer</span>
+        <h2 class="section-title">My Services</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-cog"></i></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card tilt-card reveal">
+          <div class="service-icon">
+            <i class="fas fa-cloud-upload-alt"></i>
+          </div>
+          <h3>CI/CD Automation</h3>
+          <p>End-to-end automated CI/CD pipelines using Jenkins &amp; Docker to build, test, and deploy applications with speed and reliability.</p>
+          <a href="#portfolio" class="service-link">View Projects <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card tilt-card reveal">
+          <div class="service-icon">
+            <i class="fab fa-aws"></i>
+          </div>
+          <h3>Cloud Infrastructure</h3>
+          <p>AWS cloud solutions including EC2, S3, IAM, and VPC setup for scalable and secure cloud environments.</p>
+          <a href="#portfolio" class="service-link">View Projects <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card tilt-card reveal">
+          <div class="service-icon">
+            <i class="fas fa-server"></i>
+          </div>
+          <h3>Big Data Processing</h3>
+          <p>Handling large-scale datasets using Hadoop ecosystem (HDFS, MapReduce, YARN) for data processing and analytics.</p>
+          <a href="#portfolio" class="service-link">View Projects <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card tilt-card reveal">
+          <div class="service-icon">
+            <i class="fab fa-linux"></i>
+          </div>
+          <h3>Linux Administration</h3>
+          <p>System administration, shell scripting, and server management on Ubuntu Linux for robust infrastructure.</p>
+          <a href="#portfolio" class="service-link">View Projects <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card tilt-card reveal">
+          <div class="service-icon">
+            <i class="fab fa-docker"></i>
+          </div>
+          <h3>Containerization</h3>
+          <p>Docker containerization for application packaging, image versioning, and automated deployment workflows.</p>
+          <a href="#portfolio" class="service-link">View Projects <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card tilt-card reveal">
+          <div class="service-icon">
+            <i class="fas fa-code-branch"></i>
+          </div>
+          <h3>Version Control &amp; Collaboration</h3>
+          <p>Git/GitHub for source code management, collaboration, and project tracking with JIRA integration.</p>
+          <a href="#portfolio" class="service-link">View Projects <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO SECTION ========== -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">My Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-folder-open"></i></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      <div class="portfolio-filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="devops">DevOps</button>
+        <button class="filter-btn" data-filter="bigdata">Big Data</button>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item reveal" data-category="devops">
+          <div class="portfolio-thumb">
+            <div class="portfolio-img" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <div class="portfolio-overlay">
+              <div class="portfolio-actions">
+                <button class="portfolio-btn" data-project="0"><i class="fas fa-eye"></i></button>
+                <a href="#" class="portfolio-btn"><i class="fab fa-github"></i></a>
+                <a href="#" class="portfolio-btn"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">DevOps</span>
+            <h3>Automated CI/CD Pipeline</h3>
+          </div>
+        </div>
+        <div class="portfolio-item reveal" data-category="bigdata">
+          <div class="portfolio-thumb">
+            <div class="portfolio-img" style="background: linear-gradient(135deg, #0c3483 0%, #a2b6df 100%);">
+              <i class="fas fa-film"></i>
+            </div>
+            <div class="portfolio-overlay">
+              <div class="portfolio-actions">
+                <button class="portfolio-btn" data-project="1"><i class="fas fa-eye"></i></button>
+                <a href="#" class="portfolio-btn"><i class="fab fa-github"></i></a>
+                <a href="#" class="portfolio-btn"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">Big Data</span>
+            <h3>Movie Recommendation System</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECT MODAL ========== -->
+  <div class="project-modal" id="projectModal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close"><i class="fas fa-times"></i></button>
+      <div class="modal-body">
+        <div class="modal-image"></div>
+        <div class="modal-details">
+          <span class="modal-category"></span>
+          <h2 class="modal-title"></h2>
+          <p class="modal-description"></p>
+          <div class="modal-tech"></div>
+          <div class="modal-links">
+            <a href="#" class="btn btn-primary"><i class="fab fa-github"></i> View Code</a>
+            <a href="#" class="btn btn-outline"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== EXPERIENCE SECTION ========== -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">My Journey</span>
+        <h2 class="section-title">Education &amp; Journey</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-graduation-cap"></i></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2025 - Present</div>
+          <div class="timeline-content">
+            <h3>MCA - Cloud Computing &amp; DevOps</h3>
+            <h4>Chandigarh University</h4>
+            <p>Pursuing Master of Computer Applications with specialization in Cloud Computing &amp; DevOps. Building expertise in cloud architecture, CI/CD pipelines, and infrastructure automation.</p>
+            <div class="timeline-tags">
+              <span>AWS</span><span>Docker</span><span>Jenkins</span><span>Linux</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2025</div>
+          <div class="timeline-content">
+            <h3>BCA - Bachelor of Computer Applications</h3>
+            <h4>Panskura Banamali College · Vidyasagar University</h4>
+            <p>Completed Bachelor of Computer Applications with an aggregate of 72%. Built a strong foundation in programming, data structures, and software development.</p>
+            <div class="timeline-tags">
+              <span>Python</span><span>Java</span><span>DBMS</span><span>Networking</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2023</div>
+          <div class="timeline-content">
+            <h3>Higher Secondary (12th) - Science</h3>
+            <h4>Brahmon Basan High School · WBHSC</h4>
+            <p>Completed Higher Secondary education with an outstanding 92.4% marks. Developed strong analytical and problem-solving skills.</p>
+            <div class="timeline-tags">
+              <span>Science</span><span>Mathematics</span><span>Computer Science</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2020</div>
+          <div class="timeline-content">
+            <h3>Secondary (10th)</h3>
+            <h4>Brahmon Basan High School · WBSE</h4>
+            <p>Completed Secondary education with 58% marks. Laid the groundwork for a career in technology and computing.</p>
+            <div class="timeline-tags">
+              <span>General</span><span>Mathematics</span><span>Science</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS SECTION ========== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">What They Say</span>
+        <h2 class="section-title">Testimonials</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-quote-right"></i></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      <div class="testimonial-slider reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Soumyadeep has a strong grasp of cloud computing concepts and DevOps practices. His project on automated CI/CD pipelines demonstrated excellent technical skills and attention to detail."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">CU</div>
+              <div class="author-info">
+                <h4>Cloud Computing Faculty</h4>
+                <span>Chandigarh University</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"An exceptional student with a passion for Big Data technologies. His work on the Movie Recommendation System showed impressive ability to handle large-scale data processing."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">PB</div>
+              <div class="author-info">
+                <h4>Prof. Banerjee</h4>
+                <span>Vidyasagar University</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Soumyadeep's dedication to learning cloud infrastructure and automation is remarkable. He consistently delivers high-quality work and collaborates effectively with teams."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">AR</div>
+              <div class="author-info">
+                <h4>Academic Mentor</h4>
+                <span>Chandigarh University</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"A quick learner with strong problem-solving abilities. His work on deploying applications using AWS services and Docker shows practical, hands-on expertise."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #fa709a, #fee140);">SM</div>
+              <div class="author-info">
+                <h4>Project Supervisor</h4>
+                <span>Chandigarh University</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-controls">
+          <button class="testimonial-btn prev-btn" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+          <button class="testimonial-btn next-btn" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title">Contact Me</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-envelope"></i></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Let's work together</h3>
+          <p>Have a project in mind? I'd love to hear about it. Send me a message and let's create something amazing.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-text">
+                <h4>Location</h4>
+                <span>Kharar, Punjab, India - 140301</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-text">
+                <h4>Email</h4>
+                <span>soumyadeepjana368@gmail.com</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+              <div class="contact-text">
+                <h4>Phone</h4>
+                <span>+91-8391887914</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/soumyadeep-jana-368" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="name" name="name" placeholder="Your Name" required />
+              <span class="form-error">Please enter your name</span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder="Your Email" required />
+              <span class="form-error">Please enter a valid email</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" name="subject" placeholder="Subject" required />
+            <span class="form-error">Please enter a subject</span>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
+            <span class="form-error">Please enter your message</span>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-icon">&lt;/&gt;</span>
+            <span class="logo-text">Soumyadeep<span class="accent">Jana</span></span>
+          </a>
+          <p>DevOps &amp; Cloud Engineering | CI/CD | Big Data | Linux</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">CI/CD Automation</a></li>
+            <li><a href="#">Cloud Infrastructure</a></li>
+            <li><a href="#">Big Data Processing</a></li>
+            <li><a href="#">Linux Administration</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for the latest insights and projects.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email" required />
+            <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Soumyadeep Jana. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== BACK TO TOP ========== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
